@@ -4,4 +4,4 @@ It is a free URL shortening service and API. I had one more [URL shortener](http
 
 I switched to Deta because 1st of all, I could directly host an Express app with no issues and a managed, scalable, and unlimited storage database and everything for free.
 
-Anyways, API docs [this way]().
+Anyways, API docs [[this way|API Routes]].
