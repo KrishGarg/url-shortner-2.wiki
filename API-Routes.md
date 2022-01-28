@@ -30,6 +30,14 @@ POST https://pops.gq/api/shorten
 Content-Type: application/json
 
 {
-  "longURL": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  "longURL": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
 }
+```
+
+---
+
+Get long URL from short code example with REST Client (VSCode Extension)
+```http
+GET https://pops.gq/api/shorten
+  ?shortURL=9GEWWAFm
 ```
